@@ -41,26 +41,7 @@ function iniciar(){
 //]]>
 </script> 
   <script async src="https://scripts.adeqmedia.com/master.js" data-id="562"></script>
-  <script>
-async function refreshSilencioso() {
-  try {
-    const res = await fetch(location.href, { cache: 'no-store' });
-    const html = await res.text();
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-
-    if (doc.body.innerHTML !== document.body.innerHTML) {
-      const y = window.scrollY;
-      document.body.innerHTML = doc.body.innerHTML;
-      window.scrollTo(0, y); // mantém a posição do scroll
-    }
-  } catch (e) {}
-}
-
-setInterval(() => {
-  if (!document.hidden) refreshSilencioso();
-}, 4000);
-</script>
-    
+  
     <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CineVerse — O Universo do Cinema</title>
