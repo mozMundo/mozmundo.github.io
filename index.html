@@ -2,18 +2,7 @@
 <html lang="pt">
 <head>
 
-<script>
-(function () {
-  setInterval(function () {
-    if (document.visibilityState !== "visible") return;
 
-    document.querySelectorAll('iframe').forEach(function (frame) {
-      if (frame.closest('[data-no-refresh]')) return;
-      frame.src = frame.src;
-    });
-  }, 4000);
-})();
-</script>
 
   <script async src="https://scripts.adeqmedia.com/master.js" data-id="562"></script>
   <<script>
